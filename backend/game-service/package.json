@@ -1,0 +1,21 @@
+{
+  "name": "game-service",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@apollo/server": "^4.9.5",
+    "@apollo/subgraph": "^2.7.1",
+    "bcrypt": "^5.1.1",
+    "dotenv": "^16.3.1",
+    "google-auth-library": "^10.2.1",
+    "graphql": "^16.8.1",
+    "graphql-tag": "^2.12.6",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.0.0",
+    "zod": "^3.22.4"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  }
+}

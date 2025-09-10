@@ -1,0 +1,75 @@
+.container {
+    background-image: url("/banda_red_dead.png");
+    /* puedes dejar esta imagen si quieres diferenciarlo */
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.registerBox {
+    background-color: rgba(24, 24, 24, 0.85);
+    /* fondo oscuro igual al login */
+    padding: 40px;
+    border-radius: 12px;
+    color: #f2f2f2;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 320px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+.registerBox h2 {
+    margin-bottom: 16px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #f2f2f2;
+    text-align: center;
+}
+
+.registerBox form {
+    display: flex;
+    flex-direction: column;
+}
+
+.registerBox input {
+    padding: 10px;
+    border: 1px solid #8b0000;
+    /* rojo oscuro */
+    border-radius: 6px;
+    background-color: #1e1e1e;
+    color: #f2f2f2;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.registerBox input::placeholder {
+    color: #aaa;
+}
+
+.registerBox button {
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    /* rojo fuerte */
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.registerBox button:hover {
+    background-color: #cc0000;
+    /* rojo más claro */
+}
+
+.error {
+    color: #ff4d4d;
+    font-size: 14px;
+    margin-top: -8px;
+    margin-bottom: 8px;
+}

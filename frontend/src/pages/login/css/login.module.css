@@ -1,0 +1,90 @@
+.container {
+    background-image: url("/red_dead_redeptiom.png");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.loginBox {
+    background-color: rgba(24, 24, 24, 0.85);
+    /* negro casi opaco */
+    padding: 40px;
+    border-radius: 12px;
+    color: #f2f2f2;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 320px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+.loginBox form {
+    display: flex;
+    flex-direction: column;
+}
+
+.loginBox input {
+    padding: 10px;
+    border: 1px solid #8b0000;
+    /* rojo oscuro */
+    border-radius: 6px;
+    background-color: #1e1e1e;
+    color: #f2f2f2;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.loginBox input::placeholder {
+    color: #aaa;
+}
+
+.loginBox button {
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    background-color: #a00000;
+    /* rojo fuerte */
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.loginBox button:hover {
+    background-color: #cc0000;
+    /* rojo más claro */
+}
+
+.separator {
+    text-align: center;
+    margin: 10px 0;
+    color: #aaa;
+}
+
+.gmailButton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-color: #eaeaea;
+    color: #222;
+    font-weight: bold;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.gmailButton:hover {
+    background-color: #ddd;
+}
+
+.gmailIcon {
+    width: 20px;
+    height: 20px;
+}

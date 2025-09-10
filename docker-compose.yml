@@ -1,0 +1,40 @@
+services:
+  # MongoDB para Auth Service
+  mongodb-auth:
+    image: mongo:7
+    environment:
+      - MONGO_INITDB_ROOT_USERNAME=${MONGO_USER}
+      - MONGO_INITDB_ROOT_PASSWORD=${MONGO_PASSWORD}
+    container_name: mongodb-auth
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongodb_auth_data:/data/db
+    networks:
+      - auth-network
+    restart: unless-stopped
+
+  # MongoDB para Game Service
+  mongodb-games:
+    image: mongo:7
+    environment:
+      - MONGO_INITDB_ROOT_USERNAME=${MONGO_USER}
+      - MONGO_INITDB_ROOT_PASSWORD=${MONGO_PASSWORD}
+    container_name: mongodb-games
+    ports:
+      - "27018:27017"
+    volumes:
+      - mongodb_games_data:/data/db
+    networks:
+      - game-network
+    restart: unless-stopped
+
+networks:
+  auth-network:
+    driver: bridge
+  game-network:
+    driver: bridge
+
+volumes:
+  mongodb_auth_data:
+  mongodb_games_data:
